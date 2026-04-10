@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acoustix Pro | Elite Sound</title>
+    <style>
+        :root { 
+            --gold: #c5a059; /* Champagne Gold */
+            --navy: #0a0e17; /* Deep Midnight Navy */
+            --glass: rgba(255, 255, 255, 0.03);
+            --border: rgba(255, 255, 255, 0.1);
+        }
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: var(--navy); color: white; font-family: 'Inter', sans-serif; overflow-x: hidden; }
+
+        /* Floating Premium Back Button */
+        .back-nav {
+            position: fixed;
+            top: 30px;
+            left: 30px;
+            z-index: 1000;
+            background: var(--glass);
+            backdrop-filter: blur(15px);
+            border: 1px solid var(--border);
+            padding: 12px 24px;
+            border-radius: 100px;
+            text-decoration: none;
+            color: var(--gold);
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: 0.4s;
+        }
+        .back-nav:hover { background: var(--gold); color: var(--navy); transform: translateX(10px); }
+
+        /* The Layout */
+        .container { max-width: 1300px; margin: 0 auto; display: flex; gap: 5%; }
+        
+        /* Left: The "Crazy" Sticky Visual */
+        .visual-side {
+            flex: 1;
+            height: 100vh;
+            position: sticky;
+            top: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .main-img-box {
+            width: 90%;
+            height: 80%;
+            border-radius: 40px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            box-shadow: 0 50px 100px rgba(0,0,0,0.5);
+            position: relative;
+        }
+        
+        .main-img-box img { width: 100%; height: 100%; object-fit: cover; }
+        
+        /* Right: The Content */
+        .content-side { flex: 1; padding-top: 100px; }
+        .hero-section { min-height: 90vh; display: flex; flex-direction: column; justify-content: center; }
+
+        /* "Crazy" Premium Typography */
+        h1 { 
+            font-size: 6.5rem; 
+            line-height: 0.85; 
+            letter-spacing: -5px; 
+            background: linear-gradient(to bottom, #fff, var(--gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 40px;
+        }
+
+        .desc { font-size: 1.4rem; color: #888; max-width: 450px; line-height: 1.8; margin-bottom: 50px; }
+
+        /* The Premium Action Button */
+        .buy-trigger {
+            background: var(--gold);
+            color: var(--navy);
+            width: fit-content;
+            padding: 20px 60px;
+            border-radius: 100px;
+            font-size: 1.1rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: none;
+            cursor: pointer;
+            transition: 0.5s cubic-bezier(0.2, 1, 0.3, 1);
+        }
+        .buy-trigger:hover { transform: scale(1.05); box-shadow: 0 0 40px rgba(197, 160, 89, 0.4); }
+
+        .feature-block { padding: 150px 0; border-top: 1px solid var(--border); }
+        .feature-block h2 { font-size: 3.5rem; letter-spacing: -2px; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+
+    <!-- Premium Back Link -->
+    <a href="index.html" class="back-nav">← Back to Folio</a>
+
+    <div class="container">
+        <!-- Visual Section -->
+        <div class="visual-side">
+            <div class="main-img-box">
+                <img src="k.jpg" alt="Headphones">
+            </div>
+        </div>
+
+        <!-- Text Section -->
+        <div class="content-side">
+            <div class="hero-section">
+                <p style="color: var(--gold); font-weight: 700; letter-spacing: 3px; font-size: 0.7rem; text-transform: uppercase; margin-bottom: 20px;">Mastery in Audio</p>
+                <h1>Elite <br> Sonic.</h1>
+                <p class="desc">Engineered for those who refuse to compromise. The Acoustix Pro combines rare titanium and pure digital precision.</p>
+                <button class="buy-trigger">Reserve Now — ₦120k</button>
+            </div>
+
+            <div class="feature-block">
+                <h2 style="color: var(--gold);">Pure Silence.</h2>
+                <p class="desc">Our adaptive isolation technology reads the room 200 times per second, ensuring your world remains yours alone.</p>
+            </div>
+
+            <div class="feature-block">
+                <h2 style="color: white;">40H Battery.</h2>
+                <p class="desc">A single charge lasts long enough for a trip around the globe. Power is no longer a concern.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
